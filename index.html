@@ -98,6 +98,12 @@ section.block{padding:clamp(64px,9vw,112px) 0}
 /* latest from instagram */
 .latest{background:var(--ivory-2)}
 #feed-slot{min-height:0}
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
+.samples figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--wine-900)}
+.samples img{width:100%;height:100%;object-fit:cover;display:block}
+.samples figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(36,6,16,.85));color:var(--gold-soft);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+.samples-note{font-size:.8rem;color:var(--muted);border-left:2px solid var(--gold);padding:2px 0 2px 12px;margin-bottom:20px;max-width:70ch}
+@media (max-width:700px){.samples{grid-template-columns:repeat(2,1fr);gap:10px}.samples figcaption{font-size:.64rem;padding:28px 10px 10px}}
 .fallback{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:28px;background:linear-gradient(160deg,var(--wine-700),var(--wine-900));color:var(--gold-soft);padding:clamp(28px,5vw,56px);position:relative;overflow:hidden}
 .fallback[hidden]{display:none}
 .fallback h3{font-size:clamp(1.6rem,3.4vw,2.4rem);color:#f6e7d3;margin-bottom:12px}
@@ -263,13 +269,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Our newest designs appear here as soon as we post them. Found one you love? Message us and we will take care of the rest.</p>
     </div>
     <div id="feed-slot"></div>
-    <div class="fallback" id="feed-fallback">
+    <div id="feed-fallback">
+      <p class="samples-note">Sample photos for the design preview. They will be replaced by Hurea.co photography or the live Instagram feed.</p>
+      <div class="samples">
+        <figure><img src="photos/sample-1.jpg" alt="Four pavé crystal huggie hoop earrings in gold tone"><figcaption>Pavé huggie hoops</figcaption></figure>
+        <figure><img src="photos/sample-2.jpg" alt="Gold hoop earrings with a crystal-set wrap"><figcaption>Crystal-wrap hoops</figcaption></figure>
+        <figure><img src="photos/sample-3.jpg" alt="A stack of gold-tone bracelets and cuffs held in one hand"><figcaption>Bracelet and cuff stack</figcaption></figure>
+        <figure><img src="photos/sample-4.jpg" alt="Gold-tone stackable rings with pear-cut and round crystals"><figcaption>Stackable rings</figcaption></figure>
+        <figure><img src="photos/sample-5.jpg" alt="Gold-tone rings with square crystals and a carved stone"><figcaption>Statement rings</figcaption></figure>
+        <figure><img src="photos/sample-6.jpg" alt="Interlocking gold and crystal link earrings"><figcaption>Link earrings</figcaption></figure>
+      </div>
+      <div class="fallback">
       <div>
         <h3>New pieces are posted on Instagram first.</h3>
         <p>See every design, with its name and price in the caption, then send us a message to order.</p>
         <a class="btn btn-gold" href="https://www.instagram.com/hurea.co/">See the latest on Instagram</a>
       </div>
       <svg class="ring" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="112"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M150 168h100l36 44-86 98-86-98z" style="fill:#3b0c1b"/><path d="M114 212h172M150 168l25 44 25 98 25-98 25-44M175 212l25-44 25 44"/></g></svg>
+      </div>
     </div>
     <div class="cta">
       <a class="btn btn-wine" data-wa data-wa-text="I'd like to order a piece from your latest post. I'll send the post link or a screenshot." href="https://wa.me/919959843628"><svg aria-hidden="true"><use href="#i-chat"/></svg>Order on WhatsApp</a>
